@@ -1,0 +1,340 @@
+Uri: https://blue-aaset.com/
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.htm
+Content Type: text/html
+
+Uri: https://blue-aaset.com/bbs/board.php?bo_table=event
+File Name: C:\Downloaded Web Sites\blue-aaset.com\bbs\board.php-2.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/bbs/board.php?bo_table=faq
+File Name: C:\Downloaded Web Sites\blue-aaset.com\bbs\board.php-1.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/bbs/board.php?bo_table=notice
+File Name: C:\Downloaded Web Sites\blue-aaset.com\bbs\board.php.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/data/file/event/thumb-1760201892_CkWHOUwX_5657e8e39a5e26fdd6f6cd10e01abeba2c010245_350x263.jpg
+File Name: C:\Downloaded Web Sites\blue-aaset.com\data\file\event\thumb-1760201892_CkWHOUwX_5657e8e39a5e26fdd6f6cd10e01abeba2c010245_350x263.jpg
+Content Type: image/jpeg
+
+Uri: https://blue-aaset.com/data/file/event/thumb-1760201892_zVLtBOu7_bc3d0383cacfe95dfd3ae151f88e4e0a3f6510c8_350x263.jpg
+File Name: C:\Downloaded Web Sites\blue-aaset.com\data\file\event\thumb-1760201892_zVLtBOu7_bc3d0383cacfe95dfd3ae151f88e4e0a3f6510c8_350x263.jpg
+Content Type: image/jpeg
+
+Uri: https://blue-aaset.com/ico.ico
+File Name: C:\Downloaded Web Sites\blue-aaset.com\ico.ico
+Content Type: image/x-icon
+
+Uri: https://blue-aaset.com/index.php?pa=biz&pb=1
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-1.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=biz&pb=2
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-2.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=biz&pb=3
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-3.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=center&pb=attendance
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-14.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=center&pb=roulette
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-13.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=center&pb=roulettenew
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-15.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=center&pb=rps
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-12.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=Domestic&pb=1
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-4.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=Domestic&pb=2
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-5.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=Domestic&pb=3
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-6.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=member&pb=loginform
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=overseas&pb=1
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-7.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=overseas&pb=2
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-8.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=overseas&pb=3
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-9.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=system&pb=1
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-10.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/index.php?pa=system&pb=2
+File Name: C:\Downloaded Web Sites\blue-aaset.com\index.php-11.html
+Content Type: text/html
+
+Uri: https://blue-aaset.com/js/common.js?ver=210618
+File Name: C:\Downloaded Web Sites\blue-aaset.com\js\common.js
+Content Type: application/x-javascript
+
+Uri: https://blue-aaset.com/js/font-awesome/css/font-awesome.min.css?ver=210618
+File Name: C:\Downloaded Web Sites\blue-aaset.com\js\font-awesome\css\font-awesome.min.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/js/jquery-1.12.4.min.js
+File Name: C:\Downloaded Web Sites\blue-aaset.com\js\jquery-1.12.4.min.js
+Content Type: application/x-javascript
+
+Uri: https://blue-aaset.com/Mlang/css/basic.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\css\basic.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/Mlang/css/default.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\css\default.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/Mlang/img/close.gif
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\img\close.gif
+Content Type: image/gif
+
+Uri: https://blue-aaset.com/Mlang/img/close_29_w.png
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\img\close_29_w.png
+Content Type: image/png
+
+Uri: https://blue-aaset.com/Mlang/img/icon_24_modify_w.png
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\img\icon_24_modify_w.png
+Content Type: image/png
+
+Uri: https://blue-aaset.com/Mlang/img/mlangpass_icon_34_down_w.png
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\img\mlangpass_icon_34_down_w.png
+Content Type: image/png
+
+Uri: https://blue-aaset.com/Mlang/img/m_menu5_w.png
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\img\m_menu5_w.png
+Content Type: image/png
+
+Uri: https://blue-aaset.com/Mlang/jquery/jquery-ui.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\jquery\jquery-ui.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/Mlang/jquery/swipe/swiper-bundle.min.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\jquery\swipe\swiper-bundle.min.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/Mlang/jquery/swipe/swiper-bundle.min.js
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\jquery\swipe\swiper-bundle.min.js
+Content Type: application/x-javascript
+
+Uri: https://blue-aaset.com/Mlang/js/script.js
+File Name: C:\Downloaded Web Sites\blue-aaset.com\Mlang\js\script.js
+Content Type: application/x-javascript
+
+Uri: https://blue-aaset.com/plugin/mong9-editor/source/css/mong9-base.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\plugin\mong9-editor\source\css\mong9-base.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/plugin/mong9-editor/source/css/mong9-e.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\plugin\mong9-editor\source\css\mong9-e.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/plugin/mong9-editor/source/css/mong9-m.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\plugin\mong9-editor\source\css\mong9-m.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/plugin/mong9-editor/source/css/mong9.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\plugin\mong9-editor\source\css\mong9.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/plugin/mong9-editor/source/etc/bootstrap-icons/bootstrap-icons.min.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\plugin\mong9-editor\source\etc\bootstrap-icons\bootstrap-icons.min.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/basic.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\basic.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/board.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\board.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/layout.css?v=1772096296
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\layout.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/layout.css?v=1772096323
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\layout-1.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/layout.css?v=1772096333
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\layout-2.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/layout.css?v=1772096335
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\layout-3.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/main.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\main.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/css/mobile_shop.css?ver=210618
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\css\mobile_shop.css
+Content Type: text/css
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/img/main_1_bar_img_2_b.png
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\img\main_1_bar_img_2_b.png
+Content Type: image/png
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/img/main_1_bar_img_4_b.png
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\img\main_1_bar_img_4_b.png
+Content Type: image/png
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/js/basic.js
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\js\basic.js
+Content Type: application/x-javascript
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/js/board.js
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\js\board.js
+Content Type: application/x-javascript
+
+Uri: https://blue-aaset.com/theme/Mlang_Home_Basic/js/owl.carousel.css?ver=210618
+File Name: C:\Downloaded Web Sites\blue-aaset.com\theme\Mlang_Home_Basic\js\owl.carousel.css
+Content Type: text/css
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/nanumsquare.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\nanumsquare.css
+Content Type: text/css
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareB.eot
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareB.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareB.eot?
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareB-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareB.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareB.ttf
+Content Type: font/ttf
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareB.woff
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareB.woff
+Content Type: font/woff
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareB.woff2
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareB.woff2
+Content Type: font/woff2
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareR.eot
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareR.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareR.eot?
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareR-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareR.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareR.ttf
+Content Type: font/ttf
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareR.woff
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareR.woff
+Content Type: font/woff
+
+Uri: https://cdn.jsdelivr.net/gh/hiun/NanumSquare@master/NanumSquareR.woff2
+File Name: C:\Downloaded Web Sites\blue-aaset.com\gh\hiun\NanumSquare@master\NanumSquareR.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.googleapis.com/css?family=Roboto+Condensed:300,700
+File Name: C:\Downloaded Web Sites\blue-aaset.com\css-1
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,300,400,600,700,900
+File Name: C:\Downloaded Web Sites\blue-aaset.com\css
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/earlyaccess/nanumgothic.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\earlyaccess\nanumgothic.css
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css
+File Name: C:\Downloaded Web Sites\blue-aaset.com\earlyaccess\nanummyeongjo.css
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/nanumgothic/v26/PN_3Rfi-oW3hYwmKDpxS7F_D-djb.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\nanumgothic\v26\PN_3Rfi-oW3hYwmKDpxS7F_D-djb.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/nanumgothic/v26/PN_oRfi-oW3hYwmKDpxS7F_LQv3LyVsj.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\nanumgothic\v26\PN_oRfi-oW3hYwmKDpxS7F_LQv3LyVsj.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/nanumgothic/v26/PN_oRfi-oW3hYwmKDpxS7F_LXv7LyVsj.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\nanumgothic\v26\PN_oRfi-oW3hYwmKDpxS7F_LXv7LyVsj.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/nanummyeongjo/v31/9Btx3DZF0dXLMZlywRbVRNhxy2LscnA.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\nanummyeongjo\v31\9Btx3DZF0dXLMZlywRbVRNhxy2LscnA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/nanummyeongjo/v31/9Bty3DZF0dXLMZlywRbVRNhxy2pLVGAzr_Q.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\nanummyeongjo\v31\9Bty3DZF0dXLMZlywRbVRNhxy2pLVGAzr_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/nanummyeongjo/v31/9Bty3DZF0dXLMZlywRbVRNhxy2pXV2Azr_Q.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\nanummyeongjo\v31\9Bty3DZF0dXLMZlywRbVRNhxy2pXV2Azr_Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotocondensed/v31/ieVo2ZhZI2eCN5jzbjEETS9weq8-_d6T_POl0fRJeyVVpcBO5Xk.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\robotocondensed\v31\ieVo2ZhZI2eCN5jzbjEETS9weq8-_d6T_POl0fRJeyVVpcBO5Xk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/robotocondensed/v31/ieVo2ZhZI2eCN5jzbjEETS9weq8-_d6T_POl0fRJeyXsosBO5Xk.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\robotocondensed\v31\ieVo2ZhZI2eCN5jzbjEETS9weq8-_d6T_POl0fRJeyXsosBO5Xk.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sourcesanspro/v23/6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7g.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\sourcesanspro\v23\6xK3dSBYKcSV-LCoeQqfX1RYOo3qOK7g.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sourcesanspro/v23/6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdr.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\sourcesanspro\v23\6xKydSBYKcSV-LCoeQqfX1RYOo3i54rwlxdr.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sourcesanspro/v23/6xKydSBYKcSV-LCoeQqfX1RYOo3i94_wlxdr.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\sourcesanspro\v23\6xKydSBYKcSV-LCoeQqfX1RYOo3i94_wlxdr.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sourcesanspro/v23/6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdr.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\sourcesanspro\v23\6xKydSBYKcSV-LCoeQqfX1RYOo3ig4vwlxdr.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sourcesanspro/v23/6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdr.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\sourcesanspro\v23\6xKydSBYKcSV-LCoeQqfX1RYOo3ik4zwlxdr.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sourcesanspro/v23/6xKydSBYKcSV-LCoeQqfX1RYOo3iu4nwlxdr.ttf
+File Name: C:\Downloaded Web Sites\blue-aaset.com\s\sourcesanspro\v23\6xKydSBYKcSV-LCoeQqfX1RYOo3iu4nwlxdr.ttf
+Content Type: font/ttf
+
+Uri: https://s3.tradingview.com/external-embedding/embed-widget-tickers.js
+File Name: C:\Downloaded Web Sites\blue-aaset.com\external-embedding\embed-widget-tickers.js
+Content Type: text/javascript
+
